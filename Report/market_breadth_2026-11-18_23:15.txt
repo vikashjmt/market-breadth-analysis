@@ -1,0 +1,27 @@
+Processing url : https://chartink.com/dashboard/381757
+
+Today's MB status:
+	18th Nov 26 2026: ma10 > ma20 > ma50 < ma200
+
+Market Breadth MA analysis link: https://github.com/vikashjmt/market-breadth-analysis/blob/main/market_breadth/analysis.txt
+
+DAY4 | 13th Nov 26 2026:
+     #stocks > 20 ema (Last 5 days):
+	1541, 1465, 1683, 1712, 1590
+     Market Status: MB topped out today
+Light Green
+
+DAY3 | 16th Nov 26 2026:
+     #stocks > 20 ema (Last 5 days):
+	1465, 1683, 1712, 1590, 1273
+     Market Status: Light Green
+
+DAY2 | 17th Nov 26 2026:
+     #stocks > 20 ema (Last 5 days):
+	1683, 1712, 1590, 1273, 1253
+     Market Status:  Bright to Light Green, market losing momentum
+
+DAY1 | 18th Nov 26 2026:
+     #stocks > 20 ema (Last 5 days):
+	1712, 1590, 1273, 1253, 1075
+     Market Status:  Light Red. Could be right time to panic and tighten the stop loss

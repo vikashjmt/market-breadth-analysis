@@ -1,30 +1,33 @@
 Processing url : https://chartink.com/dashboard/381757
 
 Today's MB status:
-	27th Nov 26 2026: ma10 < ma20 > ma50 < ma200
+	8th Dec 26 2026: ma10 < ma20 > ma50 < ma200
 
 Market Breadth MA analysis link: https://github.com/vikashjmt/market-breadth-analysis/blob/main/market_breadth/analysis.txt
 
-DAY4 | 23rd Nov 26 2026:
+DAY4 | 3rd Dec 26 2026:
      #stocks > 20 ema (Last 5 days):
-	1255, 1078, 1122, 1056, 920
+	1071, 1167, 1280, 1168, 1122
+     Market Status:  Yellow to Green.
+
+DAY3 | 4th Dec 26 2026:
+     #stocks > 20 ema (Last 5 days):
+	1167, 1280, 1168, 1122, 1110
      Market Status:  Light Red. Could be right time to panic and tighten the stop loss
 
-DAY3 | 25th Nov 26 2026:
+DAY2 | 7th Dec 26 2026:
      #stocks > 20 ema (Last 5 days):
-	1078, 1122, 1056, 920, 890
-     Market Status:  Light Red. Could be right time to panic and tighten the stop loss
+	1280, 1168, 1122, 1110, 1139
+     Market Status:  Yellow to Green.
 
-DAY2 | 26th Nov 26 2026:
+DAY1 | 8th Dec 26 2026:
      #stocks > 20 ema (Last 5 days):
-	1122, 1056, 920, 890, 947
+	1168, 1122, 1110, 1139, 1171
      Market Status: Yellow to Red
 
-DAY1 | 27th Nov 26 2026:
-     #stocks > 20 ema (Last 5 days):
-	1056, 920, 890, 947, 1070
-     Market Status: Yellow to Red
 
+Analysis on the weekly macd xOver screener: https://chartink.com/screener/after-weekly-macd-crossover-emas-crossed
+    Current market status: Very Bullish
 
 Analysis on the weekly macd xDown screener: https://chartink.com/screener/after-weekly-macd-crossdown
     Current market status: Very Bullish

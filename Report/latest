@@ -1,28 +1,28 @@
 Processing url : https://chartink.com/dashboard/381757
 
 Today's MB status:
-	16th Dec 26 2026: ma10 < ma20 > ma50 < ma200
+	18th Dec 26 2026: ma10 < ma20 > ma50 < ma200
 
 Market Breadth MA analysis link: https://github.com/vikashjmt/market-breadth-analysis/blob/main/market_breadth/analysis.txt
 
-DAY4 | 11th Dec 26 2026:
+DAY4 | 15th Dec 26 2026:
      #stocks > 20 ema (Last 5 days):
-	1085, 1114, 1091, 998, 969
+	1151, 1061, 1023, 995, 961
      Market Status:  Light Red. Could be right time to panic and tighten the stop loss
 
-DAY3 | 14th Dec 26 2026:
+DAY3 | 16th Dec 26 2026:
      #stocks > 20 ema (Last 5 days):
-	1114, 1091, 998, 969, 936
+	1061, 1023, 995, 961, 818
      Market Status:  Light Red. Could be right time to panic and tighten the stop loss
 
-DAY2 | 15th Dec 26 2026:
+DAY2 | 17th Dec 26 2026:
      #stocks > 20 ema (Last 5 days):
-	1091, 998, 969, 936, 902
-     Market Status:  Light Red. Could be right time to panic and tighten the stop loss
+	1023, 995, 961, 818, 838
+     Market Status: Yellow to Red
 
-DAY1 | 16th Dec 26 2026:
+DAY1 | 18th Dec 26 2026:
      #stocks > 20 ema (Last 5 days):
-	998, 969, 936, 902, 927
+	995, 961, 818, 838, 906
      Market Status: Yellow to Red
 
 
